@@ -6,8 +6,8 @@ import { HeartPulse, Users, ClipboardList, AlertCircle, Clock, Loader2 } from 'l
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listPatients, BackendPatientSummary } from '@/api/users';
-import { listNurseTasks, BackendNurseTask } from '@/api/nurseTasks';
+import { listPatients, BackendPatientSummary } from '@/services/users';
+import { listNurseTasks, BackendNurseTask } from '@/services/nurseTasks';
 
 // There is no backend "vitals due" endpoint, so this schedule stays local/mock.
 const vitalsDue = [

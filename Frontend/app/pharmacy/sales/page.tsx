@@ -7,7 +7,7 @@ import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, CartesianGrid, Toolti
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { getSalesSummary, SalesSummary } from '@/api/pharmacy';
+import { getSalesSummary, SalesSummary } from '@/services/pharmacy';
 import { colorClasses, ThemeColor } from '@/lib/colorClasses';
 
 const PharmacySales: React.FC = () => {

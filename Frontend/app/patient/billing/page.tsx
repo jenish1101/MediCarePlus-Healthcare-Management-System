@@ -6,7 +6,7 @@ import { DollarSign, FileText, Clock, TrendingUp, CreditCard, Download, CheckCir
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listInvoices, payInvoice, mapInvoice, Invoice } from '@/api/billing';
+import { listInvoices, payInvoice, mapInvoice, Invoice } from '@/services/billing';
 
 const statusColor = (status: string) => {
   const colors: Record<string, string> = {

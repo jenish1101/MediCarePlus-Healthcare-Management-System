@@ -6,7 +6,7 @@ import { Search, UserPlus, Users, Trash2, Pencil, Shield, X, Loader2 } from 'luc
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listUsers, createUser as createUserApi, updateUser as updateUserApi, deleteUser as deleteUserApi, mapSystemUser as mapUser, SystemUser } from '@/api/users';
+import { listUsers, createUser as createUserApi, updateUser as updateUserApi, deleteUser as deleteUserApi, mapSystemUser as mapUser, SystemUser } from '@/services/users';
 import { UserRole } from '@/types';
 
 const roleColor = (role: string) => {

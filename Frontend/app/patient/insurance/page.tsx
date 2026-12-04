@@ -15,7 +15,7 @@ import {
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { getMyInsurance, mapInsurance, InsurancePlan } from '@/api/insurance';
+import { getMyInsurance, mapInsurance, InsurancePlan } from '@/services/insurance';
 
 const PatientInsurance: React.FC = () => {
   const [plan, setPlan] = useState<InsurancePlan | null>(null);

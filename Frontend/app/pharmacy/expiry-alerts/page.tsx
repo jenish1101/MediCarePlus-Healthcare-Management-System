@@ -6,7 +6,7 @@ import { AlertTriangle, Search, Pill, Calendar, Package, Loader2 } from 'lucide-
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listExpiryAlerts, mapExpiryAlert, ExpiryAlert } from '@/api/pharmacy';
+import { listExpiryAlerts, mapExpiryAlert, ExpiryAlert } from '@/services/pharmacy';
 
 const PharmacyExpiryAlerts: React.FC = () => {
   const [alerts, setAlerts] = useState<ExpiryAlert[]>([]);

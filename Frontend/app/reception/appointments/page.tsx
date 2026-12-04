@@ -6,9 +6,9 @@ import { Calendar, Search, Clock, Video, MapPin, Plus, X, Loader2 } from 'lucide
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listAppointments, createAppointment, updateAppointment, mapAppointment } from '@/api/appointments';
-import { listDoctors, mapDoctor } from '@/api/doctors';
-import { listPatients, BackendPatientSummary } from '@/api/users';
+import { listAppointments, createAppointment, updateAppointment, mapAppointment } from '@/services/appointments';
+import { listDoctors, mapDoctor } from '@/services/doctors';
+import { listPatients, BackendPatientSummary } from '@/services/users';
 import { Appointment, Doctor } from '@/types';
 
 const statusColor = (status: string) => {

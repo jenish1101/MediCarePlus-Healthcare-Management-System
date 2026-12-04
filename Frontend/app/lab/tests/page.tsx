@@ -6,7 +6,7 @@ import { TestTube, Search, Clock, CheckCircle, Upload, X, FlaskConical, Loader2 
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listLabTests, mapLabTest, LabTest } from '@/api/lab';
+import { listLabTests, mapLabTest, LabTest } from '@/services/lab';
 
 const statusBadge = (status: string) => {
   const colors: Record<string, string> = {

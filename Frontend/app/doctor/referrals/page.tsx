@@ -6,8 +6,8 @@ import { Send, UserPlus, Clock, CheckCircle, AlertCircle, Loader2 } from 'lucide
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listReferrals, createReferral, mapReferral, Referral } from '@/api/referrals';
-import { listPatients } from '@/api/users';
+import { listReferrals, createReferral, mapReferral, Referral } from '@/services/referrals';
+import { listPatients } from '@/services/users';
 
 interface PatientOption {
   id: string;

@@ -7,7 +7,7 @@ import { Calendar, Clock, Video, CheckCircle, Plus, Stethoscope, Loader2 } from 
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listAppointments, cancelAppointment as cancelAppointmentApi, mapAppointment } from '@/api/appointments';
+import { listAppointments, cancelAppointment as cancelAppointmentApi, mapAppointment } from '@/services/appointments';
 import { Appointment } from '@/types';
 
 const statusColor = (status: string) => {

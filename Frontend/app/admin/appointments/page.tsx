@@ -6,7 +6,7 @@ import { Calendar, Search, Clock, Video, MapPin, Loader2 } from 'lucide-react';
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listAppointments, mapAppointment } from '@/api/appointments';
+import { listAppointments, mapAppointment } from '@/services/appointments';
 import { Appointment } from '@/types';
 import { colorClasses, ThemeColor } from '@/lib/colorClasses';
 

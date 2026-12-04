@@ -6,7 +6,7 @@ import { Package, Pill, Search, Truck, CheckCircle, Clock, MapPin, ChevronRight,
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listOrders, updateOrderStatus, mapOrder } from '@/api/pharmacy';
+import { listOrders, updateOrderStatus, mapOrder } from '@/services/pharmacy';
 import { Order } from '@/types';
 import { colorClasses, ThemeColor } from '@/lib/colorClasses';
 

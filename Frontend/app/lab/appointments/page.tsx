@@ -6,7 +6,7 @@ import { Calendar, Clock, Search, Building, CheckCircle, Loader2 } from 'lucide-
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listLabAppointments, mapLabAppointment, LabAppointment } from '@/api/lab';
+import { listLabAppointments, mapLabAppointment, LabAppointment } from '@/services/lab';
 
 const statusBadge = (status: string) => {
   const colors: Record<string, string> = {

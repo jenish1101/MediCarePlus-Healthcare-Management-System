@@ -7,7 +7,7 @@ import { Search, Phone, Mail, Calendar, FileText, Users, Loader2 } from 'lucide-
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listPatients, BackendPatientSummary } from '@/api/users';
+import { listPatients, BackendPatientSummary } from '@/services/users';
 
 interface PatientRecord {
   id: string;

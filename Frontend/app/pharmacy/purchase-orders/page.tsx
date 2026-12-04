@@ -6,7 +6,7 @@ import { ShoppingCart, Plus, X, Search, Truck, CheckCircle, Clock, Loader2 } fro
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listPurchaseOrders, createPurchaseOrder, mapPurchaseOrder, PurchaseOrder } from '@/api/pharmacy';
+import { listPurchaseOrders, createPurchaseOrder, mapPurchaseOrder, PurchaseOrder } from '@/services/pharmacy';
 
 const statusColor = (status: string) => {
   const colors: Record<string, string> = {

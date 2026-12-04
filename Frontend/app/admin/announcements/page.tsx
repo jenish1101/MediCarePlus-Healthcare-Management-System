@@ -6,7 +6,7 @@ import { Megaphone, Plus, X, Users, Send, Loader2 } from 'lucide-react';
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listAnnouncements, createAnnouncement, archiveAnnouncement, mapAnnouncement, Announcement } from '@/api/announcements';
+import { listAnnouncements, createAnnouncement, archiveAnnouncement, mapAnnouncement, Announcement } from '@/services/announcements';
 
 const roleOptions = ['all', 'patient', 'doctor', 'pharmacist', 'lab_tech', 'nurse', 'receptionist', 'supplier'];
 

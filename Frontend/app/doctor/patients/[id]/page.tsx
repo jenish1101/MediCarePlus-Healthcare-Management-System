@@ -20,9 +20,9 @@ import {
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listPatients } from '@/api/users';
-import { listMedicalNotes } from '@/api/medicalNotes';
-import { listPrescriptions, mapPrescription } from '@/api/prescriptions';
+import { listPatients } from '@/services/users';
+import { listMedicalNotes } from '@/services/medicalNotes';
+import { listPrescriptions, mapPrescription } from '@/services/prescriptions';
 import { Prescription } from '@/types';
 
 interface PatientDetail {

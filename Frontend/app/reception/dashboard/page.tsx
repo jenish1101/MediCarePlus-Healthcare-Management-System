@@ -6,8 +6,8 @@ import { UserCheck, Users, Calendar, DoorOpen, Clock, Loader2 } from 'lucide-rea
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listAppointments, mapAppointment } from '@/api/appointments';
-import { listBeds, mapBed } from '@/api/beds';
+import { listAppointments, mapAppointment } from '@/services/appointments';
+import { listBeds, mapBed } from '@/services/beds';
 import { Appointment, Bed } from '@/types';
 
 // No backend endpoint exists for a walk-in queue, so this list stays local/mock.

@@ -6,7 +6,7 @@ import { Building2, Plus, X, Users, Pencil, Trash2, Loader2 } from 'lucide-react
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listDepartments, createDepartment, deleteDepartment, mapDepartment, Department } from '@/api/departments';
+import { listDepartments, createDepartment, deleteDepartment, mapDepartment, Department } from '@/services/departments';
 
 const AdminDepartments: React.FC = () => {
   const [departments, setDepartments] = useState<Department[]>([]);

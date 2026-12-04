@@ -3,8 +3,8 @@
 import React, { createContext, useContext, useState, useCallback, useEffect, ReactNode } from 'react';
 import { NotificationIconKey } from '@/lib/notificationIcons';
 import { useAuth } from '@/contexts/AuthContext';
-import * as notificationsApi from '@/api/notifications';
-import { BackendNotification } from '@/api/notifications';
+import * as notificationsApi from '@/services/notifications';
+import { BackendNotification } from '@/services/notifications';
 
 export type NotificationCategory = 'appointment' | 'prescription' | 'lab' | 'pharmacy' | 'billing';
 

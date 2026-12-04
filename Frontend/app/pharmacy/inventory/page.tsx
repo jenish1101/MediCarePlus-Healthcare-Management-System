@@ -6,7 +6,7 @@ import { Search, Plus, Pill, AlertTriangle, X, Package, Building2, Loader2 } fro
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listInventory, addInventoryItem, mapInventory } from '@/api/pharmacy';
+import { listInventory, addInventoryItem, mapInventory } from '@/services/pharmacy';
 import { Inventory } from '@/types';
 import { colorClasses, ThemeColor } from '@/lib/colorClasses';
 

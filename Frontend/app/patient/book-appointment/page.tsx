@@ -20,8 +20,8 @@ import {
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listDoctors, mapDoctor } from '@/api/doctors';
-import { createAppointment } from '@/api/appointments';
+import { listDoctors, mapDoctor } from '@/services/doctors';
+import { createAppointment } from '@/services/appointments';
 import { Doctor } from '@/types';
 
 const STEPS = ['Select Doctor', 'Date', 'Time', 'Confirm'] as const;

@@ -6,7 +6,7 @@ import { Search, Phone, Mail, MapPin, Building2, Plus, Package, X, Loader2 } fro
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listSuppliers, mapSupplier, Supplier } from '@/api/pharmacy';
+import { listSuppliers, mapSupplier, Supplier } from '@/services/pharmacy';
 
 const emptyForm = {
   name: '',

@@ -13,7 +13,7 @@ import {
   mapLabReportDetail as mapReport,
   LabReportDetail as Report,
   LabReportStatus as BackendReportStatus
-} from '@/api/lab';
+} from '@/services/lab';
 
 const LabReports: React.FC = () => {
   const [reports, setReports] = useState<Report[]>([]);

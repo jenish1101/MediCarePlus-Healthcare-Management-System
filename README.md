@@ -15,7 +15,7 @@
 
 **A production-style hospital management platform with 8 role-based portals — appointments, pharmacy, lab workflows, billing, messaging, and more — backed by a real FastAPI + MongoDB API.**
 
-[Overview](#-overview) • [Tech Stack](#️-tech-stack) • [Features](#-features-in-detail) • [User Roles](#-user-roles) • [Architecture](#️-architecture) • [Getting Started](#-getting-started) • [Testing](#-testing)
+[Overview](#-overview) • [Tech Stack](#️-tech-stack) • [Features](#-features-in-detail) • [User Roles](#-user-roles) • [Screenshots](#-screenshots--features-by-role) • [Architecture](#️-architecture) • [Getting Started](#-getting-started) • [Testing](#-testing)
 
 <br/>
 
@@ -149,6 +149,248 @@ Each role gets its own portal — dedicated navigation, dashboard, and permissio
 
 ---
 
+## 📸 Screenshots & Features by Role
+
+Every screen below is the Next.js frontend running against the FastAPI backend with the seeded demo data. Each role signs in from the same login page and gets its own portal, sidebar and permissions; the API enforces the role on every request, so a patient token cannot reach a pharmacist endpoint.
+
+All screenshots are stored in [`Assets/screenshots/`](Assets/screenshots).
+
+**Jump to:** [Patient](#-patient) · [Doctor](#-doctor) · [Admin](#️-admin) · [Pharmacist](#-pharmacist) · [Lab Technician](#-lab-technician) · [Receptionist](#-receptionist) · [Nurse](#️-nurse) · [Supplier](#-supplier) · [Dark mode](#-dark-mode) · [Responsive design](#-responsive-design) · [API docs](#️-backend-api-docs)
+
+### 🏠 Landing & login
+
+The public landing page introduces the hospital's services and links to each portal. The login page has a role picker for all 8 roles, a one-click **Use** button for the demo account, and a link to patient self-registration.
+
+| Landing page | Login |
+|:---:|:---:|
+| ![Landing page](Assets/screenshots/landing-light.png) | ![Login page](Assets/screenshots/login-light.png) |
+
+---
+
+### 🧑‍🤝‍🧑 Patient
+
+`patient@demo.com` · portal at `/patient`
+
+| Feature | What the patient can do |
+|---------|-------------------------|
+| **Dashboard** | Counts of upcoming appointments, prescriptions, lab reports and active orders; vital signs; quick actions; recent activity |
+| **Find Doctors / Book Appointment** | Search specialists and book an in-person or video visit in a free slot |
+| **My Appointments** | View, reschedule and cancel upcoming and past appointments |
+| **Video Consultation** | Join a telemedicine call with the doctor |
+| **Prescriptions** | View and download prescriptions issued by doctors |
+| **Lab Reports** | Access and download test results |
+| **Pharmacy** | Order medicines with a cart and track deliveries |
+| **Health Timeline** | Complete medical history (visits, prescriptions, tests) in one place |
+| **Family Members** | Manage dependents under one account |
+| **Insurance** | View plan, coverage and policy details |
+| **Billing & Payments** | View invoices and pay online |
+| **Notifications, Help, Profile, Settings** | Alerts, FAQs and support, personal details, preferences and password |
+
+| Dashboard | Book Appointment |
+|:---:|:---:|
+| ![Patient dashboard](Assets/screenshots/patient-dashboard-light.png) | ![Book appointment](Assets/screenshots/patient-book-appointment-light.png) |
+| **Pharmacy** | **Lab Reports** |
+| ![Patient pharmacy](Assets/screenshots/patient-pharmacy-light.png) | ![Patient lab reports](Assets/screenshots/patient-lab-reports-light.png) |
+| **Health Timeline** | |
+| ![Health timeline](Assets/screenshots/patient-timeline-light.png) | |
+
+---
+
+### 🩺 Doctor
+
+`doctor@demo.com` · portal at `/doctor`
+
+| Feature | What the doctor can do |
+|---------|------------------------|
+| **Dashboard** | Today's appointments, total patients, monthly earnings, completed visits, quick actions and performance metrics |
+| **Appointments** | Manage patient appointments and start consultations |
+| **Video Consultation** | Run a telemedicine visit with camera controls and in-call chat |
+| **My Patients / Patient detail** | Patient list with search; per-patient history, prescriptions and notes |
+| **Medical Notes** | EMR notes linked to appointments |
+| **Prescriptions** | Issue prescriptions that flow to the patient and the pharmacy |
+| **Referrals** | Refer patients to specialists and track referral status |
+| **Messages** | Secure doctor–patient messaging threads |
+| **Earnings** | Income and payout tracking |
+| **Availability** | Set working days and consultation hours |
+
+| Dashboard | My Patients |
+|:---:|:---:|
+| ![Doctor dashboard](Assets/screenshots/doctor-dashboard-light.png) | ![Doctor patients](Assets/screenshots/doctor-patients-light.png) |
+| **Prescriptions** | **Messages** |
+| ![Doctor prescriptions](Assets/screenshots/doctor-prescriptions-light.png) | ![Doctor messages](Assets/screenshots/doctor-messages-light.png) |
+| **Earnings** | |
+| ![Doctor earnings](Assets/screenshots/doctor-earnings-light.png) | |
+
+---
+
+### 🛡️ Admin
+
+`admin@demo.com` · portal at `/admin`
+
+| Feature | What the admin can do |
+|---------|-----------------------|
+| **Dashboard** | Total patients, today's appointments, monthly revenue, available beds, weekly appointment and revenue charts |
+| **User Management** | Create, edit, deactivate and delete users of every role |
+| **Doctor Onboarding** | Review and approve pending doctor registrations |
+| **Appointments** | All appointments across the hospital |
+| **Bed Management** | Monitor beds and change status (available / occupied / maintenance) |
+| **Hospital Inventory** | Hospital-wide pharmacy stock overview |
+| **Departments** | Manage departments and units |
+| **Analytics** | Hospital performance charts and insights |
+| **Billing** | Manage invoices and payments |
+| **Audit Log** | Track who changed what across the system |
+| **Announcements** | Broadcast messages to selected roles |
+| **System Settings** | Configure hospital and platform settings |
+
+| Dashboard | Analytics |
+|:---:|:---:|
+| ![Admin dashboard](Assets/screenshots/admin-dashboard-light.png) | ![Admin analytics](Assets/screenshots/admin-analytics-light.png) |
+| **User Management** | **Bed Management** |
+| ![Admin users](Assets/screenshots/admin-users-light.png) | ![Admin beds](Assets/screenshots/admin-beds-light.png) |
+| **Billing** | |
+| ![Admin billing](Assets/screenshots/admin-billing-light.png) | |
+
+---
+
+### 💊 Pharmacist
+
+`pharmacist@demo.com` · portal at `/pharmacy`
+
+| Feature | What the pharmacist can do |
+|---------|----------------------------|
+| **Dashboard** | Stock, order and revenue overview |
+| **Prescription Fulfillment** | Link doctor prescriptions to dispense orders |
+| **Inventory** | Add and update medicines, batches, quantities, expiry dates and prices; low-stock flags |
+| **Orders** | Process and fulfill patient medicine orders |
+| **Expiry & Stock Alerts** | Low-stock and expiring-soon warnings |
+| **Purchase Orders** | Order stock from suppliers |
+| **Returns & Refunds** | Handle cancelled orders and returned medicines |
+| **Suppliers** | Supplier directory |
+| **Sales** | Sales performance and top products |
+
+| Dashboard | Inventory |
+|:---:|:---:|
+| ![Pharmacy dashboard](Assets/screenshots/pharmacist-dashboard-light.png) | ![Pharmacy inventory](Assets/screenshots/pharmacist-inventory-light.png) |
+| **Orders** | **Sales** |
+| ![Pharmacy orders](Assets/screenshots/pharmacist-orders-light.png) | ![Pharmacy sales](Assets/screenshots/pharmacist-sales-light.png) |
+
+---
+
+### 🔬 Lab Technician
+
+`lab@demo.com` · portal at `/lab`
+
+| Feature | What the lab technician can do |
+|---------|--------------------------------|
+| **Dashboard** | Total, pending and completed tests; reports generated; shortcuts to each workflow |
+| **Lab Tests** | Manage test requests and upload results |
+| **Test Catalog** | Available tests and pricing |
+| **Sample Tracking** | Barcode / sample ID workflow from collection to result |
+| **Appointments** | Sample collection schedule |
+| **Reports** | View and download generated lab reports |
+| **Equipment & QC** | Equipment status and quality control |
+
+| Dashboard | Sample Tracking |
+|:---:|:---:|
+| ![Lab dashboard](Assets/screenshots/lab-dashboard-light.png) | ![Lab samples](Assets/screenshots/lab-samples-light.png) |
+| **Reports** | **Equipment & QC** |
+| ![Lab reports](Assets/screenshots/lab-reports-light.png) | ![Lab equipment](Assets/screenshots/lab-equipment-light.png) |
+
+---
+
+### 🧾 Receptionist
+
+`receptionist@demo.com` · portal at `/reception`
+
+| Feature | What the receptionist can do |
+|---------|------------------------------|
+| **Dashboard** | Today's appointments and front-desk overview |
+| **Appointments** | Book and reschedule appointments for patients |
+| **Patients** | Search patient records and register walk-ins |
+| **Room Assignment** | Assign beds and rooms to admitted patients |
+
+| Dashboard | Appointments | Room Assignment |
+|:---:|:---:|:---:|
+| ![Reception dashboard](Assets/screenshots/receptionist-dashboard-light.png) | ![Reception appointments](Assets/screenshots/receptionist-appointments-light.png) | ![Reception rooms](Assets/screenshots/receptionist-rooms-light.png) |
+
+---
+
+### 👩‍⚕️ Nurse
+
+`nurse@demo.com` · portal at `/nurse`
+
+| Feature | What the nurse can do |
+|---------|-----------------------|
+| **Dashboard** | Assigned patients and care tasks at a glance |
+| **Care Tasks** | Filter, track and complete medication and care tasks |
+| **Patients** | Patient directory and records |
+
+| Dashboard | Care Tasks | Patients |
+|:---:|:---:|:---:|
+| ![Nurse dashboard](Assets/screenshots/nurse-dashboard-light.png) | ![Nurse tasks](Assets/screenshots/nurse-tasks-light.png) | ![Nurse patients](Assets/screenshots/nurse-patients-light.png) |
+
+---
+
+### 🚚 Supplier
+
+`supplier@demo.com` · portal at `/supplier`
+
+| Feature | What the supplier can do |
+|---------|--------------------------|
+| **Dashboard** | Pending and in-process orders, total revenue, average fulfillment time |
+| **Pharmacy Orders** | Fulfill purchase orders raised by the hospital pharmacy |
+| **Product Catalog** | Stock offered to hospital pharmacy partners |
+
+| Dashboard | Pharmacy Orders | Product Catalog |
+|:---:|:---:|:---:|
+| ![Supplier dashboard](Assets/screenshots/supplier-dashboard-light.png) | ![Supplier orders](Assets/screenshots/supplier-orders-light.png) | ![Supplier products](Assets/screenshots/supplier-products-light.png) |
+
+Every role also has **Profile** and **Settings** pages for personal details, preferences and password changes.
+
+---
+
+### 🌗 Dark mode
+
+Every page supports light and dark themes. Use the sun/moon button in the top bar to switch. The choice is saved in the browser; until a user picks one, the app follows the operating system's setting.
+
+| | Light | Dark |
+|---|:---:|:---:|
+| **Landing** | ![Landing light](Assets/screenshots/landing-light.png) | ![Landing dark](Assets/screenshots/landing-dark.png) |
+| **Login** | ![Login light](Assets/screenshots/login-light.png) | ![Login dark](Assets/screenshots/login-dark.png) |
+| **Patient** | ![Patient light](Assets/screenshots/patient-dashboard-light.png) | ![Patient dark](Assets/screenshots/patient-dashboard-dark.png) |
+| **Doctor** | ![Doctor light](Assets/screenshots/doctor-dashboard-light.png) | ![Doctor dark](Assets/screenshots/doctor-dashboard-dark.png) |
+| **Admin** | ![Admin light](Assets/screenshots/admin-dashboard-light.png) | ![Admin dark](Assets/screenshots/admin-dashboard-dark.png) |
+| **Pharmacist** | ![Pharmacist light](Assets/screenshots/pharmacist-dashboard-light.png) | ![Pharmacist dark](Assets/screenshots/pharmacist-dashboard-dark.png) |
+| **Lab Tech** | ![Lab light](Assets/screenshots/lab-dashboard-light.png) | ![Lab dark](Assets/screenshots/lab-dashboard-dark.png) |
+| **Receptionist** | ![Reception light](Assets/screenshots/receptionist-dashboard-light.png) | ![Reception dark](Assets/screenshots/receptionist-dashboard-dark.png) |
+| **Nurse** | ![Nurse light](Assets/screenshots/nurse-dashboard-light.png) | ![Nurse dark](Assets/screenshots/nurse-dashboard-dark.png) |
+| **Supplier** | ![Supplier light](Assets/screenshots/supplier-dashboard-light.png) | ![Supplier dark](Assets/screenshots/supplier-dashboard-dark.png) |
+
+---
+
+### 📱 Responsive design
+
+The layout adapts from desktop to tablet to phone. On small screens the sidebar collapses behind a ☰ menu button, stat cards reflow into a two-column grid, and tables and tabs scroll horizontally. The screenshots below are at a 390 px wide phone viewport, in both themes.
+
+| Landing | Patient | Doctor | Admin |
+|:---:|:---:|:---:|:---:|
+| <img src="Assets/screenshots/landing-mobile-light.png" width="190" alt="Landing on mobile, light"> <img src="Assets/screenshots/landing-mobile-dark.png" width="190" alt="Landing on mobile, dark"> | <img src="Assets/screenshots/patient-mobile-light.png" width="190" alt="Patient on mobile, light"> <img src="Assets/screenshots/patient-mobile-dark.png" width="190" alt="Patient on mobile, dark"> | <img src="Assets/screenshots/doctor-mobile-light.png" width="190" alt="Doctor on mobile, light"> <img src="Assets/screenshots/doctor-mobile-dark.png" width="190" alt="Doctor on mobile, dark"> | <img src="Assets/screenshots/admin-mobile-light.png" width="190" alt="Admin on mobile, light"> <img src="Assets/screenshots/admin-mobile-dark.png" width="190" alt="Admin on mobile, dark"> |
+
+| Pharmacist | Lab Tech | Receptionist | Nurse | Supplier |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="Assets/screenshots/pharmacist-mobile-light.png" width="150" alt="Pharmacist on mobile, light"> <img src="Assets/screenshots/pharmacist-mobile-dark.png" width="150" alt="Pharmacist on mobile, dark"> | <img src="Assets/screenshots/lab-mobile-light.png" width="150" alt="Lab on mobile, light"> <img src="Assets/screenshots/lab-mobile-dark.png" width="150" alt="Lab on mobile, dark"> | <img src="Assets/screenshots/receptionist-mobile-light.png" width="150" alt="Reception on mobile, light"> <img src="Assets/screenshots/receptionist-mobile-dark.png" width="150" alt="Reception on mobile, dark"> | <img src="Assets/screenshots/nurse-mobile-light.png" width="150" alt="Nurse on mobile, light"> <img src="Assets/screenshots/nurse-mobile-dark.png" width="150" alt="Nurse on mobile, dark"> | <img src="Assets/screenshots/supplier-mobile-light.png" width="150" alt="Supplier on mobile, light"> <img src="Assets/screenshots/supplier-mobile-dark.png" width="150" alt="Supplier on mobile, dark"> |
+
+---
+
+### ⚙️ Backend API docs
+
+FastAPI generates interactive Swagger docs at `/docs`, where every endpoint can be tried in the browser after clicking **Authorize** with a JWT.
+
+![FastAPI Swagger docs](Assets/FastAPI_Doc.png)
+
+
+---
+
 ## 🏗️ Architecture
 
 Two independent apps connected purely over a REST API — no shared code or monorepo tooling, just `NEXT_PUBLIC_API_URL` pointing the frontend at the backend.
@@ -193,7 +435,7 @@ app/
 │
 └── supplier/     (6 pages)  dashboard · products · orders · settings · profile
 
-api/                      ← one typed module per backend entity — the entire
+services/                 ← one typed module per backend entity — the entire
 ├── appointments.ts       ← API surface of the app lives in this one folder
 ├── auth.ts
 ├── billing.ts
@@ -291,15 +533,15 @@ tests/
  Browser
    │
    ▼
- Next.js page  ──▶  api/<entity>.ts  ──▶  lib/api.ts  ──[ JWT Bearer ]──▶  FastAPI route
-   ▲                                          │                                │
-   │                                    auto-refreshes                  role dependency
-   │                                    expired tokens                  (e.g. PharmacistUser)
-   │                                                                            │
-   └────────────────────── JSON response ◀─────────────────────────── MongoDB (via Beanie)
+ Next.js page  ──▶  services/<entity>.ts  ──▶  lib/api.ts  ──[ JWT Bearer ]──▶  FastAPI route
+   ▲                                               │                                │
+   │                                         auto-refreshes                  role dependency
+   │                                         expired tokens                  (e.g. PharmacistUser)
+   │                                                                                 │
+   └────────────────────── JSON response ◀──────────────────────────────── MongoDB (via Beanie)
 ```
 
-1. A page calls a typed function from `api/<entity>.ts` (e.g. `listAppointments()`).
+1. A page calls a typed function from `services/<entity>.ts` (e.g. `listAppointments()`).
 2. That function calls the shared `lib/api.ts` client, which attaches the JWT and — if the token has expired — silently refreshes it and retries once before the caller ever sees an error.
 3. The request hits a FastAPI route guarded by a **role dependency**, so authorization can't be bypassed from the frontend even if the UI were modified.
 4. The route calls into `services/`, which reads/writes MongoDB through Beanie models, and returns a Pydantic-validated response.

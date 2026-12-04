@@ -16,7 +16,7 @@ import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { colorClasses, ThemeColor } from '@/lib/colorClasses';
 import { ApiError } from '@/lib/api';
-import { getMyEarnings, EarningsSummary } from '@/api/doctors';
+import { getMyEarnings, EarningsSummary } from '@/services/doctors';
 
 const DoctorEarnings: React.FC = () => {
   const [summary, setSummary] = useState<EarningsSummary | null>(null);

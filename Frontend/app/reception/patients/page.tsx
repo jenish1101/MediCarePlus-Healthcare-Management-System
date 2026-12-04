@@ -6,7 +6,7 @@ import { Users, Plus, Search, Phone, Mail, X, Loader2 } from 'lucide-react';
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listPatients, mapPatientSummary } from '@/api/users';
+import { listPatients, mapPatientSummary } from '@/services/users';
 
 interface PatientRow {
   id: string;

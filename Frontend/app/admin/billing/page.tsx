@@ -7,7 +7,7 @@ import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { exportCsv, exportPdfReport } from '@/lib/exportReport';
 import { ApiError } from '@/lib/api';
-import { listInvoices, mapInvoice, Invoice } from '@/api/billing';
+import { listInvoices, mapInvoice, Invoice } from '@/services/billing';
 
 const statusColor = (status: string) => {
   const colors: Record<string, string> = {

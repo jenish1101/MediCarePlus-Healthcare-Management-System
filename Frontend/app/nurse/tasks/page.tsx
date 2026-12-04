@@ -6,7 +6,7 @@ import { Pill, ClipboardList, CheckCircle2, Clock, Loader2 } from 'lucide-react'
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listNurseTasks, completeNurseTask, mapNurseTask as mapTask, CareTask } from '@/api/nurseTasks';
+import { listNurseTasks, completeNurseTask, mapNurseTask as mapTask, CareTask } from '@/services/nurseTasks';
 
 const NurseTasks: React.FC = () => {
   const [tasks, setTasks] = useState<CareTask[]>([]);

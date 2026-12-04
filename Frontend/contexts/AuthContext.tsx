@@ -3,9 +3,9 @@
 import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
 import { User, UserRole } from '@/types';
 import { getAccessToken, setTokens, clearTokens } from '@/lib/authToken';
-import * as authApi from '@/api/auth';
-import * as usersApi from '@/api/users';
-import { mapCurrentUser } from '@/api/auth';
+import * as authApi from '@/services/auth';
+import * as usersApi from '@/services/users';
+import { mapCurrentUser } from '@/services/auth';
 
 interface SignupData {
   name: string;

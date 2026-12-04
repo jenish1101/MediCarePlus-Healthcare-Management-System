@@ -6,7 +6,7 @@ import { Pill, Download, FileText, Stethoscope, ShoppingCart, Loader2 } from 'lu
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listPrescriptions, mapPrescription } from '@/api/prescriptions';
+import { listPrescriptions, mapPrescription } from '@/services/prescriptions';
 import { Prescription } from '@/types';
 
 const PatientPrescriptions: React.FC = () => {

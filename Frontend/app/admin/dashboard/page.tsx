@@ -8,9 +8,9 @@ import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContaine
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listAppointments, mapAppointment } from '@/api/appointments';
-import { listBeds, mapBed } from '@/api/beds';
-import { listInventory, mapInventory } from '@/api/pharmacy';
+import { listAppointments, mapAppointment } from '@/services/appointments';
+import { listBeds, mapBed } from '@/services/beds';
+import { listInventory, mapInventory } from '@/services/pharmacy';
 import { Appointment, Bed, Inventory } from '@/types';
 import { colorClasses, ThemeColor } from '@/lib/colorClasses';
 

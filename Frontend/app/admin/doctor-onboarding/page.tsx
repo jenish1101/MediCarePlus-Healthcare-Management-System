@@ -6,7 +6,7 @@ import { Stethoscope, CheckCircle, XCircle, Clock, Search, Loader2 } from 'lucid
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listDoctorOnboarding, approveDoctorOnboarding, mapPendingDoctor, PendingDoctor } from '@/api/doctorOnboarding';
+import { listDoctorOnboarding, approveDoctorOnboarding, mapPendingDoctor, PendingDoctor } from '@/services/doctorOnboarding';
 
 const statusColor = (status: string) => {
   const colors: Record<string, string> = {

@@ -6,7 +6,7 @@ import { Users, UserPlus, Trash2, X, Heart, Calendar, Phone, Loader2 } from 'luc
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listFamilyMembers, addFamilyMember, removeFamilyMember, mapFamilyMember, FamilyMember } from '@/api/familyMembers';
+import { listFamilyMembers, addFamilyMember, removeFamilyMember, mapFamilyMember, FamilyMember } from '@/services/familyMembers';
 
 const relationshipOptions = ['Spouse', 'Son', 'Daughter', 'Parent', 'Sibling', 'Other'];
 

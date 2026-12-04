@@ -6,8 +6,8 @@ import { FileText, Plus, X, Calendar, User, Stethoscope, Loader2 } from 'lucide-
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listMedicalNotes, createMedicalNote } from '@/api/medicalNotes';
-import { listPatients } from '@/api/users';
+import { listMedicalNotes, createMedicalNote } from '@/services/medicalNotes';
+import { listPatients } from '@/services/users';
 
 interface MedicalNote {
   id: string;

@@ -18,7 +18,7 @@ import MedicineCard from '@/components/MedicineCard';
 import CartItemRow from '@/components/CartItemRow';
 import { getMedicineCategory } from '@/components/medicineUtils';
 import { ApiError } from '@/lib/api';
-import { listInventory, listOrders, createOrder, mapInventory, mapOrder } from '@/api/pharmacy';
+import { listInventory, listOrders, createOrder, mapInventory, mapOrder } from '@/services/pharmacy';
 import { Inventory, Order } from '@/types';
 
 type Tab = 'browse' | 'orders' | 'cart';

@@ -20,9 +20,9 @@ import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { colorClasses, ThemeColor } from '@/lib/colorClasses';
 import { api, ApiError } from '@/lib/api';
-import { listAppointments, mapAppointment } from '@/api/appointments';
-import { listPrescriptions, mapPrescription } from '@/api/prescriptions';
-import { listOrders, mapOrder } from '@/api/pharmacy';
+import { listAppointments, mapAppointment } from '@/services/appointments';
+import { listPrescriptions, mapPrescription } from '@/services/prescriptions';
+import { listOrders, mapOrder } from '@/services/pharmacy';
 import { mapLabReport, BackendLabReport } from '@/lib/mappers';
 import { Appointment, Prescription, LabReport, Order } from '@/types';
 

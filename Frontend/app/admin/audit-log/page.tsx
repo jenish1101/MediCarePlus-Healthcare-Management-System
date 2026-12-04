@@ -6,7 +6,7 @@ import { ScrollText, Search, User, Settings, Shield, FileText, Loader2 } from 'l
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listAuditLog, mapAuditEntry, AuditEntry } from '@/api/auditLog';
+import { listAuditLog, mapAuditEntry, AuditEntry } from '@/services/auditLog';
 
 const categoryIcon = (cat: string) => {
   const icons: Record<string, React.ElementType> = {

@@ -1,6 +1,6 @@
 import { api } from '@/lib/api';
 import { UserRole } from '@/types';
-import { BackendUserPublic } from '@/api/auth';
+import { BackendUserPublic } from '@/services/auth';
 
 export type BackendUser = BackendUserPublic & { created_at?: string };
 

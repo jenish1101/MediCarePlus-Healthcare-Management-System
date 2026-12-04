@@ -6,7 +6,7 @@ import { Search, Pill, AlertTriangle, Package, Building2, Loader2 } from 'lucide
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listInventory, mapInventory } from '@/api/pharmacy';
+import { listInventory, mapInventory } from '@/services/pharmacy';
 import { Inventory } from '@/types';
 import { colorClasses, ThemeColor } from '@/lib/colorClasses';
 

@@ -6,8 +6,8 @@ import { FileText, Plus, Pill, X, Stethoscope, Loader2 } from 'lucide-react';
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listPrescriptions, createPrescription, mapPrescription } from '@/api/prescriptions';
-import { listPatients } from '@/api/users';
+import { listPrescriptions, createPrescription, mapPrescription } from '@/services/prescriptions';
+import { listPatients } from '@/services/users';
 import { Prescription } from '@/types';
 
 interface PatientOption {

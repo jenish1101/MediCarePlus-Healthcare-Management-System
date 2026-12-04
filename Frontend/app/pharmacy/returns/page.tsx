@@ -6,7 +6,7 @@ import { RotateCcw, Search, DollarSign, Package, CheckCircle, Clock, Loader2 } f
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listReturns, updateReturnStatus, mapReturn, ReturnRequest } from '@/api/pharmacy';
+import { listReturns, updateReturnStatus, mapReturn, ReturnRequest } from '@/services/pharmacy';
 
 const statusColor = (status: string) => {
   const colors: Record<string, string> = {

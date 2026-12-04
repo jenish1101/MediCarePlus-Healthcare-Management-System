@@ -22,7 +22,7 @@ import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { exportCsv, exportPdfReport } from '@/lib/exportReport';
 import { ApiError } from '@/lib/api';
-import { getAnalyticsSummary, AnalyticsSummary } from '@/api/analytics';
+import { getAnalyticsSummary, AnalyticsSummary } from '@/services/analytics';
 import { colorClasses, ThemeColor } from '@/lib/colorClasses';
 
 // Illustrative breakdowns below (patient growth trend, per-department load,

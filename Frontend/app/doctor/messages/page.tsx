@@ -6,7 +6,7 @@ import { MessageSquare, Send, Search, Circle, ArrowLeft, Loader2 } from 'lucide-
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listMessageThreads, sendMessage as sendMessageApi, mapThread, Conversation } from '@/api/messages';
+import { listMessageThreads, sendMessage as sendMessageApi, mapThread, Conversation } from '@/services/messages';
 
 const DoctorMessages: React.FC = () => {
   const [activeId, setActiveId] = useState<string | null>(null);

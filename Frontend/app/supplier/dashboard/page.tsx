@@ -6,7 +6,7 @@ import { Package, Clock, DollarSign, Truck, Loader2 } from 'lucide-react';
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listSupplierOrders, mapSupplierOrder, SupplyOrder } from '@/api/supplier';
+import { listSupplierOrders, mapSupplierOrder, SupplyOrder } from '@/services/supplier';
 
 const SupplierDashboard: React.FC = () => {
   const [orders, setOrders] = useState<SupplyOrder[]>([]);

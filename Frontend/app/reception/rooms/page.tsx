@@ -6,7 +6,7 @@ import { Bed as BedIcon, UserPlus, Loader2 } from 'lucide-react';
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listBeds, updateBed, mapBed } from '@/api/beds';
+import { listBeds, updateBed, mapBed } from '@/services/beds';
 import { Bed } from '@/types';
 
 const statusStyle: Record<string, { bg: string; text: string; dot: string; label: string }> = {

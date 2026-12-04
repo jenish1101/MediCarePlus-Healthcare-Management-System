@@ -7,7 +7,7 @@ import { Package, DollarSign, AlertTriangle, Pill, FileText, ShoppingCart, Rotat
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listInventory, listOrders, mapInventory, mapOrder } from '@/api/pharmacy';
+import { listInventory, listOrders, mapInventory, mapOrder } from '@/services/pharmacy';
 import { Inventory, Order } from '@/types';
 import { colorClasses, ThemeColor } from '@/lib/colorClasses';
 

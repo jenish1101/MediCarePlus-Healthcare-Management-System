@@ -18,7 +18,7 @@ import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { colorClasses, ThemeColor } from '@/lib/colorClasses';
 import { ApiError } from '@/lib/api';
-import { listAppointments, mapAppointment } from '@/api/appointments';
+import { listAppointments, mapAppointment } from '@/services/appointments';
 import { Appointment } from '@/types';
 import { useAuth } from '@/contexts/AuthContext';
 

@@ -8,7 +8,7 @@ import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { colorClasses, ThemeColor } from '@/lib/colorClasses';
 import { ApiError } from '@/lib/api';
-import { listAppointments, updateAppointment, mapAppointment } from '@/api/appointments';
+import { listAppointments, updateAppointment, mapAppointment } from '@/services/appointments';
 import { Appointment } from '@/types';
 
 const statusColor = (status: string) => {

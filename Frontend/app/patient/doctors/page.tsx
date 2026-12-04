@@ -7,7 +7,7 @@ import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import DoctorCard from '@/components/DoctorCard';
 import { ApiError } from '@/lib/api';
-import { listDoctors, mapDoctor } from '@/api/doctors';
+import { listDoctors, mapDoctor } from '@/services/doctors';
 import { Doctor } from '@/types';
 
 type SortOption = 'rating' | 'experience' | 'fees-asc' | 'fees-desc';

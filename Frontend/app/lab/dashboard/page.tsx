@@ -8,7 +8,7 @@ import { TestTube, FileText, Clock, CheckCircle, BookOpen, ScanBarcode, Wrench, 
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listLabReports } from '@/api/lab';
+import { listLabReports } from '@/services/lab';
 import { mapLabReport } from '@/lib/mappers';
 import { LabReport } from '@/types';
 

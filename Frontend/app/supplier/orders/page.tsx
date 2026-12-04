@@ -6,7 +6,7 @@ import { Truck, Package, CheckCircle2, Clock, Loader2 } from 'lucide-react';
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listSupplierOrders, mapSupplierOrder, SupplyOrder } from '@/api/supplier';
+import { listSupplierOrders, mapSupplierOrder, SupplyOrder } from '@/services/supplier';
 
 // The backend order status is a free-form string with no fixed step set and no
 // status-update endpoint, so this stepper only recognizes the common values and

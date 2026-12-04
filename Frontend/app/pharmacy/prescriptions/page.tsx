@@ -6,7 +6,7 @@ import { FileText, Pill, Search, CheckCircle, Clock, Package, Loader2 } from 'lu
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listFulfillment, advanceFulfillment as advanceFulfillmentApi, mapFulfillment, FulfillmentRx } from '@/api/pharmacy';
+import { listFulfillment, advanceFulfillment as advanceFulfillmentApi, mapFulfillment, FulfillmentRx } from '@/services/pharmacy';
 
 const statusColor = (status: string) => {
   const colors: Record<string, string> = {

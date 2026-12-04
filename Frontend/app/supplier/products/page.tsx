@@ -6,7 +6,7 @@ import { Package, Search, Plus, Loader2 } from 'lucide-react';
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listSupplierProducts, mapProduct, Product } from '@/api/supplier';
+import { listSupplierProducts, mapProduct, Product } from '@/services/supplier';
 
 const statusStyle: Record<Product['status'], string> = {
   'in-stock': 'bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400',

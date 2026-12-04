@@ -6,7 +6,7 @@ import { Users, HeartPulse, ChevronDown, ChevronUp, Search, Loader2 } from 'luci
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listPatients, mapPatientSummary as mapPatient, PatientSummary as PatientRow } from '@/api/users';
+import { listPatients, mapPatientSummary as mapPatient, PatientSummary as PatientRow } from '@/services/users';
 
 const NursePatients: React.FC = () => {
   const [patients, setPatients] = useState<PatientRow[]>([]);

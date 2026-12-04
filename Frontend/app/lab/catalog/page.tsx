@@ -6,7 +6,7 @@ import { BookOpen, Search, DollarSign, Clock, TestTube, Loader2 } from 'lucide-r
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listLabCatalog, mapCatalogTest, CatalogTest } from '@/api/lab';
+import { listLabCatalog, mapCatalogTest, CatalogTest } from '@/services/lab';
 
 const LabCatalog: React.FC = () => {
   const [catalogTests, setCatalogTests] = useState<CatalogTest[]>([]);

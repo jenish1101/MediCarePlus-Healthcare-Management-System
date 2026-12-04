@@ -6,7 +6,7 @@ import { Wrench, CheckCircle, AlertTriangle, XCircle, Calendar, Activity, Loader
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { listLabEquipment, runEquipmentQc, mapEquipment, Equipment } from '@/api/lab';
+import { listLabEquipment, runEquipmentQc, mapEquipment, Equipment } from '@/services/lab';
 
 const statusConfig = {
   operational: { icon: CheckCircle, color: 'bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400', label: 'Operational' },

@@ -16,7 +16,7 @@ import {
 import DashboardLayout from '@/components/DashboardLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import { ApiError } from '@/lib/api';
-import { getMyHealthTimeline, BackendTimelineEvent } from '@/api/healthTimeline';
+import { getMyHealthTimeline, BackendTimelineEvent } from '@/services/healthTimeline';
 
 type TimelineType = 'all' | 'appointment' | 'prescription' | 'lab';
 
