@@ -189,10 +189,20 @@ The public landing page introduces the hospital's services and links to each por
 | Dashboard | Book Appointment |
 |:---:|:---:|
 | ![Patient dashboard](Assets/screenshots/patient-dashboard-light.png) | ![Book appointment](Assets/screenshots/patient-book-appointment-light.png) |
-| **Pharmacy** | **Lab Reports** |
-| ![Patient pharmacy](Assets/screenshots/patient-pharmacy-light.png) | ![Patient lab reports](Assets/screenshots/patient-lab-reports-light.png) |
-| **Health Timeline** | |
-| ![Health timeline](Assets/screenshots/patient-timeline-light.png) | |
+| **My Appointments** | **Find Doctors** |
+| ![Patient appointments](Assets/screenshots/patient-appointments-light.png) | ![Find doctors](Assets/screenshots/patient-find-doctors-light.png) |
+| **Video Consultation** | **Prescriptions** |
+| ![Video consultation](Assets/screenshots/patient-consultation-light.png) | ![Patient prescriptions](Assets/screenshots/patient-prescriptions-light.png) |
+| **Lab Reports** | **Pharmacy** |
+| ![Patient lab reports](Assets/screenshots/patient-lab-reports-light.png) | ![Patient pharmacy](Assets/screenshots/patient-pharmacy-light.png) |
+| **Health Timeline** | **Billing & Payments** |
+| ![Health timeline](Assets/screenshots/patient-timeline-light.png) | ![Patient billing](Assets/screenshots/patient-billing-light.png) |
+| **Family Members** | **Insurance** |
+| ![Family members](Assets/screenshots/patient-family-light.png) | ![Patient insurance](Assets/screenshots/patient-insurance-light.png) |
+| **Notifications** | **Help & FAQ** |
+| ![Patient notifications](Assets/screenshots/patient-notifications-light.png) | ![Patient help](Assets/screenshots/patient-help-light.png) |
+| **Profile** | **Settings** |
+| ![Patient profile](Assets/screenshots/patient-profile-light.png) | ![Patient settings](Assets/screenshots/patient-settings-light.png) |
 
 ---
 
@@ -213,13 +223,21 @@ The public landing page introduces the hospital's services and links to each por
 | **Earnings** | Income and payout tracking |
 | **Availability** | Set working days and consultation hours |
 
-| Dashboard | My Patients |
+| Dashboard | Appointments |
 |:---:|:---:|
-| ![Doctor dashboard](Assets/screenshots/doctor-dashboard-light.png) | ![Doctor patients](Assets/screenshots/doctor-patients-light.png) |
-| **Prescriptions** | **Messages** |
-| ![Doctor prescriptions](Assets/screenshots/doctor-prescriptions-light.png) | ![Doctor messages](Assets/screenshots/doctor-messages-light.png) |
-| **Earnings** | |
-| ![Doctor earnings](Assets/screenshots/doctor-earnings-light.png) | |
+| ![Doctor dashboard](Assets/screenshots/doctor-dashboard-light.png) | ![Doctor appointments](Assets/screenshots/doctor-appointments-light.png) |
+| **Video Consultation** | **My Patients** |
+| ![Doctor video consultation](Assets/screenshots/doctor-consultation-light.png) | ![Doctor my patients](Assets/screenshots/doctor-patients-light.png) |
+| **Patient Detail** | **Medical Notes** |
+| ![Doctor patient detail](Assets/screenshots/doctor-patient-detail-light.png) | ![Doctor medical notes](Assets/screenshots/doctor-notes-light.png) |
+| **Prescriptions** | **Referrals** |
+| ![Doctor prescriptions](Assets/screenshots/doctor-prescriptions-light.png) | ![Doctor referrals](Assets/screenshots/doctor-referrals-light.png) |
+| **Messages** | **Earnings** |
+| ![Doctor messages](Assets/screenshots/doctor-messages-light.png) | ![Doctor earnings](Assets/screenshots/doctor-earnings-light.png) |
+| **Availability** | **Profile** |
+| ![Doctor availability](Assets/screenshots/doctor-availability-light.png) | ![Doctor profile](Assets/screenshots/doctor-profile-light.png) |
+| **Settings** | |
+| ![Doctor settings](Assets/screenshots/doctor-settings-light.png) | |
 
 ---
 
@@ -242,13 +260,21 @@ The public landing page introduces the hospital's services and links to each por
 | **Announcements** | Broadcast messages to selected roles |
 | **System Settings** | Configure hospital and platform settings |
 
-| Dashboard | Analytics |
+| Dashboard | User Management |
 |:---:|:---:|
-| ![Admin dashboard](Assets/screenshots/admin-dashboard-light.png) | ![Admin analytics](Assets/screenshots/admin-analytics-light.png) |
-| **User Management** | **Bed Management** |
-| ![Admin users](Assets/screenshots/admin-users-light.png) | ![Admin beds](Assets/screenshots/admin-beds-light.png) |
-| **Billing** | |
-| ![Admin billing](Assets/screenshots/admin-billing-light.png) | |
+| ![Admin dashboard](Assets/screenshots/admin-dashboard-light.png) | ![Admin user management](Assets/screenshots/admin-users-light.png) |
+| **Doctor Onboarding** | **Appointments** |
+| ![Admin doctor onboarding](Assets/screenshots/admin-doctor-onboarding-light.png) | ![Admin appointments](Assets/screenshots/admin-appointments-light.png) |
+| **Bed Management** | **Hospital Inventory** |
+| ![Admin bed management](Assets/screenshots/admin-beds-light.png) | ![Admin hospital inventory](Assets/screenshots/admin-inventory-light.png) |
+| **Departments** | **Analytics** |
+| ![Admin departments](Assets/screenshots/admin-departments-light.png) | ![Admin analytics](Assets/screenshots/admin-analytics-light.png) |
+| **Billing** | **Audit Log** |
+| ![Admin billing](Assets/screenshots/admin-billing-light.png) | ![Admin audit log](Assets/screenshots/admin-audit-log-light.png) |
+| **Announcements** | **Profile** |
+| ![Admin announcements](Assets/screenshots/admin-announcements-light.png) | ![Admin profile](Assets/screenshots/admin-profile-light.png) |
+| **System Settings** | |
+| ![Admin system settings](Assets/screenshots/admin-settings-light.png) | |
 
 ---
 
@@ -268,11 +294,19 @@ The public landing page introduces the hospital's services and links to each por
 | **Suppliers** | Supplier directory |
 | **Sales** | Sales performance and top products |
 
-| Dashboard | Inventory |
+| Dashboard | Prescription Fulfillment |
 |:---:|:---:|
-| ![Pharmacy dashboard](Assets/screenshots/pharmacist-dashboard-light.png) | ![Pharmacy inventory](Assets/screenshots/pharmacist-inventory-light.png) |
-| **Orders** | **Sales** |
-| ![Pharmacy orders](Assets/screenshots/pharmacist-orders-light.png) | ![Pharmacy sales](Assets/screenshots/pharmacist-sales-light.png) |
+| ![Pharmacy dashboard](Assets/screenshots/pharmacist-dashboard-light.png) | ![Pharmacy prescription fulfillment](Assets/screenshots/pharmacist-prescriptions-light.png) |
+| **Inventory** | **Orders** |
+| ![Pharmacy inventory](Assets/screenshots/pharmacist-inventory-light.png) | ![Pharmacy orders](Assets/screenshots/pharmacist-orders-light.png) |
+| **Expiry & Stock Alerts** | **Purchase Orders** |
+| ![Pharmacy expiry & stock alerts](Assets/screenshots/pharmacist-expiry-alerts-light.png) | ![Pharmacy purchase orders](Assets/screenshots/pharmacist-purchase-orders-light.png) |
+| **Returns & Refunds** | **Suppliers** |
+| ![Pharmacy returns & refunds](Assets/screenshots/pharmacist-returns-light.png) | ![Pharmacy suppliers](Assets/screenshots/pharmacist-suppliers-light.png) |
+| **Sales** | **Profile** |
+| ![Pharmacy sales](Assets/screenshots/pharmacist-sales-light.png) | ![Pharmacy profile](Assets/screenshots/pharmacist-profile-light.png) |
+| **Settings** | |
+| ![Pharmacy settings](Assets/screenshots/pharmacist-settings-light.png) | |
 
 ---
 
@@ -290,11 +324,17 @@ The public landing page introduces the hospital's services and links to each por
 | **Reports** | View and download generated lab reports |
 | **Equipment & QC** | Equipment status and quality control |
 
-| Dashboard | Sample Tracking |
+| Dashboard | Lab Tests |
 |:---:|:---:|
-| ![Lab dashboard](Assets/screenshots/lab-dashboard-light.png) | ![Lab samples](Assets/screenshots/lab-samples-light.png) |
-| **Reports** | **Equipment & QC** |
-| ![Lab reports](Assets/screenshots/lab-reports-light.png) | ![Lab equipment](Assets/screenshots/lab-equipment-light.png) |
+| ![Lab dashboard](Assets/screenshots/lab-dashboard-light.png) | ![Lab lab tests](Assets/screenshots/lab-tests-light.png) |
+| **Test Catalog** | **Sample Tracking** |
+| ![Lab test catalog](Assets/screenshots/lab-catalog-light.png) | ![Lab sample tracking](Assets/screenshots/lab-samples-light.png) |
+| **Appointments** | **Reports** |
+| ![Lab appointments](Assets/screenshots/lab-appointments-light.png) | ![Lab reports](Assets/screenshots/lab-reports-light.png) |
+| **Equipment & QC** | **Profile** |
+| ![Lab equipment & qc](Assets/screenshots/lab-equipment-light.png) | ![Lab profile](Assets/screenshots/lab-profile-light.png) |
+| **Settings** | |
+| ![Lab settings](Assets/screenshots/lab-settings-light.png) | |
 
 ---
 
@@ -309,9 +349,13 @@ The public landing page introduces the hospital's services and links to each por
 | **Patients** | Search patient records and register walk-ins |
 | **Room Assignment** | Assign beds and rooms to admitted patients |
 
-| Dashboard | Appointments | Room Assignment |
-|:---:|:---:|:---:|
-| ![Reception dashboard](Assets/screenshots/receptionist-dashboard-light.png) | ![Reception appointments](Assets/screenshots/receptionist-appointments-light.png) | ![Reception rooms](Assets/screenshots/receptionist-rooms-light.png) |
+| Dashboard | Appointments |
+|:---:|:---:|
+| ![Reception dashboard](Assets/screenshots/receptionist-dashboard-light.png) | ![Reception appointments](Assets/screenshots/receptionist-appointments-light.png) |
+| **Patients** | **Room Assignment** |
+| ![Reception patients](Assets/screenshots/receptionist-patients-light.png) | ![Reception room assignment](Assets/screenshots/receptionist-rooms-light.png) |
+| **Profile** | **Settings** |
+| ![Reception profile](Assets/screenshots/receptionist-profile-light.png) | ![Reception settings](Assets/screenshots/receptionist-settings-light.png) |
 
 ---
 
@@ -325,9 +369,13 @@ The public landing page introduces the hospital's services and links to each por
 | **Care Tasks** | Filter, track and complete medication and care tasks |
 | **Patients** | Patient directory and records |
 
-| Dashboard | Care Tasks | Patients |
-|:---:|:---:|:---:|
-| ![Nurse dashboard](Assets/screenshots/nurse-dashboard-light.png) | ![Nurse tasks](Assets/screenshots/nurse-tasks-light.png) | ![Nurse patients](Assets/screenshots/nurse-patients-light.png) |
+| Dashboard | Care Tasks |
+|:---:|:---:|
+| ![Nurse dashboard](Assets/screenshots/nurse-dashboard-light.png) | ![Nurse care tasks](Assets/screenshots/nurse-tasks-light.png) |
+| **Patients** | **Profile** |
+| ![Nurse patients](Assets/screenshots/nurse-patients-light.png) | ![Nurse profile](Assets/screenshots/nurse-profile-light.png) |
+| **Settings** | |
+| ![Nurse settings](Assets/screenshots/nurse-settings-light.png) | |
 
 ---
 
@@ -341,9 +389,13 @@ The public landing page introduces the hospital's services and links to each por
 | **Pharmacy Orders** | Fulfill purchase orders raised by the hospital pharmacy |
 | **Product Catalog** | Stock offered to hospital pharmacy partners |
 
-| Dashboard | Pharmacy Orders | Product Catalog |
-|:---:|:---:|:---:|
-| ![Supplier dashboard](Assets/screenshots/supplier-dashboard-light.png) | ![Supplier orders](Assets/screenshots/supplier-orders-light.png) | ![Supplier products](Assets/screenshots/supplier-products-light.png) |
+| Dashboard | Pharmacy Orders |
+|:---:|:---:|
+| ![Supplier dashboard](Assets/screenshots/supplier-dashboard-light.png) | ![Supplier pharmacy orders](Assets/screenshots/supplier-orders-light.png) |
+| **Product Catalog** | **Profile** |
+| ![Supplier product catalog](Assets/screenshots/supplier-products-light.png) | ![Supplier profile](Assets/screenshots/supplier-profile-light.png) |
+| **Settings** | |
+| ![Supplier settings](Assets/screenshots/supplier-settings-light.png) | |
 
 Every role also has **Profile** and **Settings** pages for personal details, preferences and password changes.
 
